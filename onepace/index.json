@@ -4,7 +4,10 @@
     "name": "One Pace",
     "version": "0.3.2",
     "main": "gh:remusa/shiru-extensions/onepace/sources/onepace",
-    "update": "https://raw.githubusercontent.com/remusa/shiru-extensions/master/onepace/index.json",
+    "update": [
+      "gh:remusa/shiru-extensions/onepace",
+      "https://raw.githubusercontent.com/remusa/shiru-extensions/master/onepace/index.json"
+    ],
     "type": "torrent",
     "speed": "fast",
     "accuracy": "medium",
