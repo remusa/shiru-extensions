@@ -53,6 +53,24 @@ node onepace/scripts/build-catalog.mjs --no-nyaa
 
 Cached HTTP responses live in `onepace/scripts/.cache/` and are gitignored. Delete it to force fresh fetches.
 
+### Hayase mirror
+
+Mirrors community Hayase extensions into Shiru format. Each Shiru source is a shim that imports the upstream Hayase module and adapts its API (`test()` -> `validate()`, `options` -> `this.settings`, `absoluteEpisodeNumber` -> `absoluteEpisode`). Upstream code is imported at runtime, so code stays in sync; only the manifest is regenerated.
+
+Regenerate:
+
+```
+node hayase/scripts/sync-hayase.mjs
+```
+
+The NSFW/hentai index is excluded by default. Include it explicitly:
+
+```
+node hayase/scripts/sync-hayase.mjs --nsfw
+```
+
+`.github/workflows/sync-hayase.yml` runs the sync every six hours and commits only when an upstream manifest changed.
+
 ### Nyaa
 
 Nyaa and Sukebei torrent search. Ported from [Spithskia/Shiru-Extensions](https://github.com/Spithskia/Shiru-Extensions).

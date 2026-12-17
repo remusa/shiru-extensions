@@ -1,0 +1,503 @@
+[
+  {
+    "id": "animetosho-multi-new",
+    "name": "AnimeTosho Multi",
+    "version": "0.0.2",
+    "main": "sources/animetosho-multi-new",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "medium",
+    "description": "Mirrored from https://exten.pages.dev/multi/index.json",
+    "icon": "https://animetosho.xyz/static/favicon.ico",
+    "settings": [
+      {
+        "key": "useTorrent",
+        "label": "UseTorrent",
+        "description": "Use .torrent files instead of magnet links, this can cause issues with some internet providers if they block some domains",
+        "type": "toggle",
+        "default": false
+      }
+    ]
+  },
+  {
+    "id": "animetosho-new",
+    "name": "AnimeTosho",
+    "version": "0.0.2",
+    "main": "sources/animetosho-new",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "medium",
+    "description": "Mirrored from https://exten.pages.dev/index.json",
+    "icon": "https://animetosho.xyz/static/favicon.ico",
+    "settings": [
+      {
+        "key": "useTorrent",
+        "label": "UseTorrent",
+        "description": "Use .torrent files instead of magnet links, this can cause issues with some internet providers if they block some domains",
+        "type": "toggle",
+        "default": false
+      }
+    ]
+  },
+  {
+    "id": "anisearch",
+    "name": "AniSearch",
+    "version": "0.0.5",
+    "main": "sources/anisearch",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "high",
+    "description": "Mirrored from https://exten.pages.dev/index.json",
+    "icon": "https://api.anisearch.org/swagger/favicon-32x32.png"
+  },
+  {
+    "id": "anitorrent.animetosho",
+    "name": "AnimeTosho",
+    "version": "1.0.31",
+    "main": "sources/anitorrent.animetosho",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "high",
+    "description": "Aggregator with anidb episode-ID mapping. High accuracy via exact ID lookup, falls back to text search. Mirrored from https://raw.githubusercontent.com/anh9000/anitorrent/main/hayase/index.json",
+    "icon": "https://animetosho.org/favicon.ico"
+  },
+  {
+    "id": "anitorrent.nyaa",
+    "name": "Nyaa",
+    "version": "1.0.41",
+    "main": "sources/anitorrent.nyaa",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "medium",
+    "description": "Searches nyaa.si directly for anime torrents. Full firehose, string-search matched, strict episode filter. Mirrored from https://raw.githubusercontent.com/anh9000/anitorrent/main/hayase/index.json",
+    "icon": "https://nyaa.si/static/favicon.png"
+  },
+  {
+    "id": "anitorrent.seadex",
+    "name": "Seadex",
+    "version": "1.0.2",
+    "main": "sources/anitorrent.seadex",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "high",
+    "description": "Manually curated best releases per anime, looked up by AniList ID. Returns batches/movies tagged best or alt. Mirrored from https://raw.githubusercontent.com/anh9000/anitorrent/main/hayase/index.json",
+    "icon": "https://releases.moe/favicon.png"
+  },
+  {
+    "id": "anitorrent.subsplease",
+    "name": "SubsPlease",
+    "version": "1.0.29",
+    "main": "sources/anitorrent.subsplease",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "high",
+    "description": "Direct API for currently-airing weekly fansubs from SubsPlease. Catches new episodes immediately on release, but only covers shows in their fansub catalog. Mirrored from https://raw.githubusercontent.com/anh9000/anitorrent/main/hayase/index.json",
+    "icon": "https://subsplease.org/favicon.ico"
+  },
+  {
+    "id": "anitorrent.toonshub",
+    "name": "ToonsHub",
+    "version": "1.0.34",
+    "main": "sources/anitorrent.toonshub",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "high",
+    "description": "ToonsHub releases on nyaa.si. Title-prefix filter for the [ToonsHub] group. Wide coverage of currently-airing shows, both subbed and dual-audio variants. Group's Telegram: t.me/thtorrents. Mirrored from https://raw.githubusercontent.com/anh9000/anitorrent/main/hayase/index.json",
+    "icon": "https://nyaa.si/static/favicon.png"
+  },
+  {
+    "id": "anitorrent.yameii",
+    "name": "Yameii (Dubs)",
+    "version": "1.0.37",
+    "main": "sources/anitorrent.yameii",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "high",
+    "description": "English dub uploads from Yameii on nyaa.si. Single-uploader source, highly consistent quality. IRC: #Yameii@irc.rizon.net. Mirrored from https://raw.githubusercontent.com/anh9000/anitorrent/main/hayase/index.json",
+    "icon": "https://nyaa.si/static/favicon.png"
+  },
+  {
+    "id": "badomen.extension.nyaa",
+    "name": "Nyaa.si",
+    "version": "2.1.0",
+    "main": "sources/badomen.extension.nyaa",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "medium",
+    "description": "Mirrored from https://raw.githubusercontent.com/450omenz/hayase-extensions/refs/heads/main/index.json",
+    "icon": "https://nyaa.si/static/favicon.png"
+  },
+  {
+    "id": "badomen.extension.sukebei",
+    "name": "Sukebei",
+    "version": "2.1.0",
+    "main": "sources/badomen.extension.sukebei",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "medium",
+    "description": "Mirrored from https://raw.githubusercontent.com/450omenz/hayase-extensions/refs/heads/main/index.json",
+    "icon": "https://nyaa.si/static/favicon.png"
+  },
+  {
+    "id": "nekobt",
+    "name": "NekoBT",
+    "version": "0.1.2",
+    "main": "sources/nekobt",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "high",
+    "description": "Mirrored from https://exten.pages.dev/index.json",
+    "icon": "https://nekobt.to/cdn/pfp/null/64"
+  },
+  {
+    "id": "nekobt-multi",
+    "name": "NekoBT MultiSub",
+    "version": "0.1.3",
+    "main": "sources/nekobt-multi",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "high",
+    "description": "Mirrored from https://exten.pages.dev/multi/index.json",
+    "icon": "https://nekobt.to/cdn/pfp/null/64",
+    "settings": [
+      {
+        "key": "language",
+        "label": "Language",
+        "description": "Preferred language for results, if the source supports it",
+        "type": "dropdown",
+        "default": "en",
+        "options": [
+          {
+            "label": "ja",
+            "value": "ja"
+          },
+          {
+            "label": "en",
+            "value": "en"
+          },
+          {
+            "label": "enm",
+            "value": "enm"
+          },
+          {
+            "label": "af",
+            "value": "af"
+          },
+          {
+            "label": "sq",
+            "value": "sq"
+          },
+          {
+            "label": "ar",
+            "value": "ar"
+          },
+          {
+            "label": "eu",
+            "value": "eu"
+          },
+          {
+            "label": "bn",
+            "value": "bn"
+          },
+          {
+            "label": "bs",
+            "value": "bs"
+          },
+          {
+            "label": "bg",
+            "value": "bg"
+          },
+          {
+            "label": "my",
+            "value": "my"
+          },
+          {
+            "label": "yue",
+            "value": "yue"
+          },
+          {
+            "label": "ca",
+            "value": "ca"
+          },
+          {
+            "label": "zh-hans",
+            "value": "zh-hans"
+          },
+          {
+            "label": "zh-hant",
+            "value": "zh-hant"
+          },
+          {
+            "label": "kw",
+            "value": "kw"
+          },
+          {
+            "label": "hr",
+            "value": "hr"
+          },
+          {
+            "label": "cs",
+            "value": "cs"
+          },
+          {
+            "label": "da",
+            "value": "da"
+          },
+          {
+            "label": "nl",
+            "value": "nl"
+          },
+          {
+            "label": "eo",
+            "value": "eo"
+          },
+          {
+            "label": "et",
+            "value": "et"
+          },
+          {
+            "label": "fi",
+            "value": "fi"
+          },
+          {
+            "label": "fil",
+            "value": "fil"
+          },
+          {
+            "label": "fr-fr",
+            "value": "fr-fr"
+          },
+          {
+            "label": "fr-ca",
+            "value": "fr-ca"
+          },
+          {
+            "label": "gd",
+            "value": "gd"
+          },
+          {
+            "label": "gl",
+            "value": "gl"
+          },
+          {
+            "label": "ka",
+            "value": "ka"
+          },
+          {
+            "label": "de",
+            "value": "de"
+          },
+          {
+            "label": "el",
+            "value": "el"
+          },
+          {
+            "label": "gu",
+            "value": "gu"
+          },
+          {
+            "label": "he",
+            "value": "he"
+          },
+          {
+            "label": "hi",
+            "value": "hi"
+          },
+          {
+            "label": "hu",
+            "value": "hu"
+          },
+          {
+            "label": "is",
+            "value": "is"
+          },
+          {
+            "label": "id",
+            "value": "id"
+          },
+          {
+            "label": "ga",
+            "value": "ga"
+          },
+          {
+            "label": "it",
+            "value": "it"
+          },
+          {
+            "label": "jv",
+            "value": "jv"
+          },
+          {
+            "label": "kn",
+            "value": "kn"
+          },
+          {
+            "label": "kk",
+            "value": "kk"
+          },
+          {
+            "label": "ko",
+            "value": "ko"
+          },
+          {
+            "label": "la",
+            "value": "la"
+          },
+          {
+            "label": "lv",
+            "value": "lv"
+          },
+          {
+            "label": "lt",
+            "value": "lt"
+          },
+          {
+            "label": "mk",
+            "value": "mk"
+          },
+          {
+            "label": "ms",
+            "value": "ms"
+          },
+          {
+            "label": "ml",
+            "value": "ml"
+          },
+          {
+            "label": "mt",
+            "value": "mt"
+          },
+          {
+            "label": "zh",
+            "value": "zh"
+          },
+          {
+            "label": "mr",
+            "value": "mr"
+          },
+          {
+            "label": "mn",
+            "value": "mn"
+          },
+          {
+            "label": "ne",
+            "value": "ne"
+          },
+          {
+            "label": "no",
+            "value": "no"
+          },
+          {
+            "label": "fa",
+            "value": "fa"
+          },
+          {
+            "label": "pl",
+            "value": "pl"
+          },
+          {
+            "label": "pt-pt",
+            "value": "pt-pt"
+          },
+          {
+            "label": "pt-br",
+            "value": "pt-br"
+          },
+          {
+            "label": "pa",
+            "value": "pa"
+          },
+          {
+            "label": "ro",
+            "value": "ro"
+          },
+          {
+            "label": "ru",
+            "value": "ru"
+          },
+          {
+            "label": "sr",
+            "value": "sr"
+          },
+          {
+            "label": "si",
+            "value": "si"
+          },
+          {
+            "label": "sk",
+            "value": "sk"
+          },
+          {
+            "label": "sl",
+            "value": "sl"
+          },
+          {
+            "label": "es-es",
+            "value": "es-es"
+          },
+          {
+            "label": "es-419",
+            "value": "es-419"
+          },
+          {
+            "label": "sv",
+            "value": "sv"
+          },
+          {
+            "label": "ta",
+            "value": "ta"
+          },
+          {
+            "label": "te",
+            "value": "te"
+          },
+          {
+            "label": "th",
+            "value": "th"
+          },
+          {
+            "label": "tr",
+            "value": "tr"
+          },
+          {
+            "label": "uk",
+            "value": "uk"
+          },
+          {
+            "label": "vi",
+            "value": "vi"
+          },
+          {
+            "label": "zxx",
+            "value": "zxx"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "seadex",
+    "name": "Seadex",
+    "version": "0.0.8",
+    "main": "sources/seadex",
+    "update": "gh:remusa/shiru-extensions/hayase",
+    "type": "torrent",
+    "speed": "moderate",
+    "accuracy": "high",
+    "description": "Mirrored from https://exten.pages.dev/index.json",
+    "icon": "https://releases.moe/favicon.png"
+  }
+]

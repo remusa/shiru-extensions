@@ -1,0 +1,37 @@
+name: sync-hayase
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-hayase
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sync upstream Hayase manifests
+        run: node hayase/scripts/sync-hayase.mjs
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- hayase; then
+            echo "no changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hayase
+          git commit -m "chore(hayase): sync upstream manifests"
+          git push
