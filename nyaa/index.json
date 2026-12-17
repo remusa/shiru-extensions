@@ -1,0 +1,13 @@
+[
+  {
+    "id": "nyaa",
+    "name": "Nyaa",
+    "version": "0.1.0",
+    "main": "sources/nyaa",
+    "update": "gh:remusa/shiru-extensions/nyaa",
+    "type": "torrent",
+    "speed": "slow",
+    "accuracy": "medium",
+    "description": "A public tracker with limited functionality, it lacks a proper API and advanced search. In some cases it will be harder to find niche or multi-season series without encountering unrelated or inaccurate results."
+  }
+]

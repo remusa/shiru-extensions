@@ -1,0 +1,43 @@
+[
+  {
+    "id": "onepace",
+    "name": "One Pace",
+    "version": "0.1.0",
+    "main": "sources/onepace",
+    "update": "gh:remusa/shiru-extensions/onepace",
+    "type": "torrent",
+    "speed": "fast",
+    "accuracy": "medium",
+    "description": "One Pace recut releases mapped to One Piece episode numbers. Results appear under One Piece because AniList has no One Pace entry.",
+    "settings": [
+      {
+        "key": "includeExtended",
+        "label": "Extended cuts",
+        "type": "toggle",
+        "default": false,
+        "description": "Include One Pace Extended releases, which keep extra fight scenes."
+      },
+      {
+        "key": "showUnseeded",
+        "label": "Show unseeded",
+        "type": "toggle",
+        "default": false,
+        "description": "Include releases with no known seeders. Shiru hides these by default anyway."
+      },
+      {
+        "key": "allReleases",
+        "label": "All releases per episode",
+        "type": "toggle",
+        "default": false,
+        "description": "Show every resolution and duplicate encode. Off keeps the best resolution and seeder count per One Pace episode."
+      },
+      {
+        "key": "fallbackLowerResolution",
+        "label": "Fallback to lower resolution",
+        "type": "toggle",
+        "default": true,
+        "description": "If the requested resolution is unavailable, allow lower-resolution releases."
+      }
+    ]
+  }
+]
