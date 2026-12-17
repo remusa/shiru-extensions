@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T06:17:46.712Z",
+  "generated": "2026-12-17T07:06:23.991Z",
   "sources": {
     "sheets": "https://docs.google.com/spreadsheets/d/1HQRMJgu_zArp-sLnvFMDzOyjdsht87eFLECxMK858lA",
     "rss": "https://onepace.net/en/releases/rss.xml",
@@ -7,9 +7,9 @@
   },
   "stats": {
     "rssItems": 521,
-    "matched": 404,
-    "skipped": 117,
-    "episodes": 564,
+    "matched": 425,
+    "skipped": 96,
+    "episodes": 602,
     "nyaaHashes": 475
   },
   "episodes": {
@@ -4786,6 +4786,1026 @@
           "covered": [
             90,
             91
+          ]
+        }
+      }
+    ],
+    "92": [
+      {
+        "title": "[One Pace] Alabasta 1 [92-94] [1080p] [7EDFBC7A]",
+        "hash": "c37f33461b04ad4b373bc4fcad8460fbea2c196b",
+        "magnet": "magnet:?xt=urn:btih:c37f33461b04ad4b373bc4fcad8460fbea2c196b&dn=%5BOne+Pace%5D%5B155-157%5D+Alabasta+01+%5B1080p%5D%5B7EDFBC7A%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 843055104,
+        "seeders": 75,
+        "leechers": 2,
+        "downloads": 1037,
+        "date": "2026-11-03T00:03:00.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 1,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            92,
+            94
+          ]
+        }
+      }
+    ],
+    "93": [
+      {
+        "title": "[One Pace] Alabasta 2 [93-95] [1080p] [A4AF9BF1]",
+        "hash": "3b19ccda0cf7988127af3b311573ccd0bed55236",
+        "magnet": "magnet:?xt=urn:btih:3b19ccda0cf7988127af3b311573ccd0bed55236&dn=%5BOne+Pace%5D%5B157-159%5D+Alabasta+02+%5B1080p%5D%5BA4AF9BF1%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 912365978,
+        "seeders": 80,
+        "leechers": 3,
+        "downloads": 1030,
+        "date": "2026-11-03T00:03:00.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 2,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            93,
+            94,
+            95
+          ]
+        }
+      }
+    ],
+    "94": [
+      {
+        "title": "[One Pace] Alabasta 2 [93-95] [1080p] [A4AF9BF1]",
+        "hash": "3b19ccda0cf7988127af3b311573ccd0bed55236",
+        "magnet": "magnet:?xt=urn:btih:3b19ccda0cf7988127af3b311573ccd0bed55236&dn=%5BOne+Pace%5D%5B157-159%5D+Alabasta+02+%5B1080p%5D%5BA4AF9BF1%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 912365978,
+        "seeders": 80,
+        "leechers": 3,
+        "downloads": 1030,
+        "date": "2026-11-03T00:03:00.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 2,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            93,
+            94,
+            95
+          ]
+        }
+      },
+      {
+        "title": "[One Pace] Alabasta 1 [92-94] [1080p] [7EDFBC7A]",
+        "hash": "c37f33461b04ad4b373bc4fcad8460fbea2c196b",
+        "magnet": "magnet:?xt=urn:btih:c37f33461b04ad4b373bc4fcad8460fbea2c196b&dn=%5BOne+Pace%5D%5B155-157%5D+Alabasta+01+%5B1080p%5D%5B7EDFBC7A%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 843055104,
+        "seeders": 75,
+        "leechers": 2,
+        "downloads": 1037,
+        "date": "2026-11-03T00:03:00.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 1,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            92,
+            94
+          ]
+        }
+      }
+    ],
+    "95": [
+      {
+        "title": "[One Pace] Alabasta 2 [93-95] [1080p] [A4AF9BF1]",
+        "hash": "3b19ccda0cf7988127af3b311573ccd0bed55236",
+        "magnet": "magnet:?xt=urn:btih:3b19ccda0cf7988127af3b311573ccd0bed55236&dn=%5BOne+Pace%5D%5B157-159%5D+Alabasta+02+%5B1080p%5D%5BA4AF9BF1%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 912365978,
+        "seeders": 80,
+        "leechers": 3,
+        "downloads": 1030,
+        "date": "2026-11-03T00:03:00.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 2,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            93,
+            94,
+            95
+          ]
+        }
+      }
+    ],
+    "96": [
+      {
+        "title": "[One Pace] Alabasta 3 [96-98] [1080p] [73003149]",
+        "hash": "4f3742283679c68ee64ccf1a7fbf71f1acb600da",
+        "magnet": "magnet:?xt=urn:btih:4f3742283679c68ee64ccf1a7fbf71f1acb600da&dn=%5BOne+Pace%5D%5B159%2C+161-162%5D+Arabasta+03+%5B1080p%5D%5B73003149%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969",
+        "size": 560778445,
+        "seeders": 100,
+        "leechers": 1,
+        "downloads": 34539,
+        "date": "2023-07-29T04:28:08.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 3,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            96,
+            97,
+            98
+          ]
+        }
+      }
+    ],
+    "97": [
+      {
+        "title": "[One Pace] Alabasta 3 [96-98] [1080p] [73003149]",
+        "hash": "4f3742283679c68ee64ccf1a7fbf71f1acb600da",
+        "magnet": "magnet:?xt=urn:btih:4f3742283679c68ee64ccf1a7fbf71f1acb600da&dn=%5BOne+Pace%5D%5B159%2C+161-162%5D+Arabasta+03+%5B1080p%5D%5B73003149%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969",
+        "size": 560778445,
+        "seeders": 100,
+        "leechers": 1,
+        "downloads": 34539,
+        "date": "2023-07-29T04:28:08.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 3,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            96,
+            97,
+            98
+          ]
+        }
+      }
+    ],
+    "98": [
+      {
+        "title": "[One Pace] Alabasta 3 [96-98] [1080p] [73003149]",
+        "hash": "4f3742283679c68ee64ccf1a7fbf71f1acb600da",
+        "magnet": "magnet:?xt=urn:btih:4f3742283679c68ee64ccf1a7fbf71f1acb600da&dn=%5BOne+Pace%5D%5B159%2C+161-162%5D+Arabasta+03+%5B1080p%5D%5B73003149%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969",
+        "size": 560778445,
+        "seeders": 100,
+        "leechers": 1,
+        "downloads": 34539,
+        "date": "2023-07-29T04:28:08.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 3,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            96,
+            97,
+            98
+          ]
+        }
+      },
+      {
+        "title": "[One Pace] Alabasta 4 [98-457] [1080p] [FF1E1708]",
+        "hash": "48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de",
+        "magnet": "magnet:?xt=urn:btih:48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de&dn=%5BOne+Pace%5D%5B159-164%5D+Arabasta+04+%5B1080p%5D%5BFF1E1708%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 538653491,
+        "seeders": 95,
+        "leechers": 1,
+        "downloads": 16501,
+        "date": "2023-11-25T00:29:59.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 4,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            98,
+            100,
+            101,
+            103,
+            457
+          ]
+        }
+      }
+    ],
+    "100": [
+      {
+        "title": "[One Pace] Alabasta 5 [100-104] [1080p] [E9E8604E]",
+        "hash": "1f6197f6cf42220277a4edef259b74bd93ee5c4d",
+        "magnet": "magnet:?xt=urn:btih:1f6197f6cf42220277a4edef259b74bd93ee5c4d&dn=%5BOne+Pace%5D%5B164-166%5D+Arabasta+05+%5B1080p%5D%5BE9E8604E%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
+        "size": 640050790,
+        "seeders": 99,
+        "leechers": 1,
+        "downloads": 44960,
+        "date": "2021-05-10T02:17:42.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 5,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            100,
+            103,
+            104
+          ]
+        }
+      },
+      {
+        "title": "[One Pace] Alabasta 4 [98-457] [1080p] [FF1E1708]",
+        "hash": "48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de",
+        "magnet": "magnet:?xt=urn:btih:48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de&dn=%5BOne+Pace%5D%5B159-164%5D+Arabasta+04+%5B1080p%5D%5BFF1E1708%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 538653491,
+        "seeders": 95,
+        "leechers": 1,
+        "downloads": 16501,
+        "date": "2023-11-25T00:29:59.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 4,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            98,
+            100,
+            101,
+            103,
+            457
+          ]
+        }
+      }
+    ],
+    "101": [
+      {
+        "title": "[One Pace] Alabasta 4 [98-457] [1080p] [FF1E1708]",
+        "hash": "48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de",
+        "magnet": "magnet:?xt=urn:btih:48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de&dn=%5BOne+Pace%5D%5B159-164%5D+Arabasta+04+%5B1080p%5D%5BFF1E1708%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 538653491,
+        "seeders": 95,
+        "leechers": 1,
+        "downloads": 16501,
+        "date": "2023-11-25T00:29:59.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 4,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            98,
+            100,
+            101,
+            103,
+            457
+          ]
+        }
+      }
+    ],
+    "103": [
+      {
+        "title": "[One Pace] Alabasta 5 [100-104] [1080p] [E9E8604E]",
+        "hash": "1f6197f6cf42220277a4edef259b74bd93ee5c4d",
+        "magnet": "magnet:?xt=urn:btih:1f6197f6cf42220277a4edef259b74bd93ee5c4d&dn=%5BOne+Pace%5D%5B164-166%5D+Arabasta+05+%5B1080p%5D%5BE9E8604E%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
+        "size": 640050790,
+        "seeders": 99,
+        "leechers": 1,
+        "downloads": 44960,
+        "date": "2021-05-10T02:17:42.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 5,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            100,
+            103,
+            104
+          ]
+        }
+      },
+      {
+        "title": "[One Pace] Alabasta 4 [98-457] [1080p] [FF1E1708]",
+        "hash": "48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de",
+        "magnet": "magnet:?xt=urn:btih:48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de&dn=%5BOne+Pace%5D%5B159-164%5D+Arabasta+04+%5B1080p%5D%5BFF1E1708%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 538653491,
+        "seeders": 95,
+        "leechers": 1,
+        "downloads": 16501,
+        "date": "2023-11-25T00:29:59.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 4,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            98,
+            100,
+            101,
+            103,
+            457
+          ]
+        }
+      }
+    ],
+    "104": [
+      {
+        "title": "[One Pace] Alabasta 5 [100-104] [1080p] [E9E8604E]",
+        "hash": "1f6197f6cf42220277a4edef259b74bd93ee5c4d",
+        "magnet": "magnet:?xt=urn:btih:1f6197f6cf42220277a4edef259b74bd93ee5c4d&dn=%5BOne+Pace%5D%5B164-166%5D+Arabasta+05+%5B1080p%5D%5BE9E8604E%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
+        "size": 640050790,
+        "seeders": 99,
+        "leechers": 1,
+        "downloads": 44960,
+        "date": "2021-05-10T02:17:42.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 5,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            100,
+            103,
+            104
+          ]
+        }
+      }
+    ],
+    "105": [
+      {
+        "title": "[One Pace] Alabasta 6 [105-105] [1080p] [58865EA7]",
+        "hash": "e7c6688ee517f4b291a6a5fef0c4e50d143314ae",
+        "magnet": "magnet:?xt=urn:btih:e7c6688ee517f4b291a6a5fef0c4e50d143314ae&dn=%5BOne+Pace%5D%5B167-168%5D+Arabasta+06+%5B1080p%5D%5B58865EA7%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
+        "size": 495347302,
+        "seeders": 77,
+        "leechers": 1,
+        "downloads": 7790,
+        "date": "2021-07-06T04:00:49.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 6,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            105
+          ]
+        }
+      }
+    ],
+    "106": [
+      {
+        "title": "[One Pace] Alabasta 7 [106-106] [1080p] [CFA091A0]",
+        "hash": "c3d949cf5c3229da4e355867599bea0933a23ec2",
+        "magnet": "magnet:?xt=urn:btih:c3d949cf5c3229da4e355867599bea0933a23ec2&dn=%5BOne+Pace%5D%5B169-170%5D+Arabasta+07+%5B1080p%5D%5BCFA091A0%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
+        "size": 382310810,
+        "seeders": 92,
+        "leechers": 1,
+        "downloads": 43303,
+        "date": "2021-07-13T22:13:33.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 7,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            106
+          ]
+        }
+      }
+    ],
+    "107": [
+      {
+        "title": "[One Pace] Alabasta 8 [107-108] [1080p] [726FD61C]",
+        "hash": "66df46977cd5206f7684963ac3af20ada7dfdea4",
+        "magnet": "magnet:?xt=urn:btih:66df46977cd5206f7684963ac3af20ada7dfdea4&dn=%5BOne+Pace%5D%5B171-174%5D+Arabasta+08+%5B1080p%5D%5B726FD61C%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
+        "size": 715023974,
+        "seeders": 97,
+        "leechers": 1,
+        "downloads": 43909,
+        "date": "2021-09-01T04:22:37.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 8,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            107,
+            108
+          ]
+        }
+      }
+    ],
+    "108": [
+      {
+        "title": "[One Pace] Alabasta 8 [107-108] [1080p] [726FD61C]",
+        "hash": "66df46977cd5206f7684963ac3af20ada7dfdea4",
+        "magnet": "magnet:?xt=urn:btih:66df46977cd5206f7684963ac3af20ada7dfdea4&dn=%5BOne+Pace%5D%5B171-174%5D+Arabasta+08+%5B1080p%5D%5B726FD61C%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
+        "size": 715023974,
+        "seeders": 97,
+        "leechers": 1,
+        "downloads": 43909,
+        "date": "2021-09-01T04:22:37.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 8,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            107,
+            108
+          ]
+        }
+      }
+    ],
+    "109": [
+      {
+        "title": "[One Pace] Alabasta 9 [109-110] [1080p] [A905C964]",
+        "hash": "56cd276106efe594f9722a27e63b4de25f6a0248",
+        "magnet": "magnet:?xt=urn:btih:56cd276106efe594f9722a27e63b4de25f6a0248&dn=%5BOne+Pace%5D%5B175-178%5D+Arabasta+09+%5B1080p%5D%5BA905C964%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
+        "size": 683566694,
+        "seeders": 100,
+        "leechers": 1,
+        "downloads": 41830,
+        "date": "2021-11-27T10:42:17.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 9,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            109,
+            110
+          ]
+        }
+      }
+    ],
+    "110": [
+      {
+        "title": "[One Pace] Alabasta 9 [109-110] [1080p] [A905C964]",
+        "hash": "56cd276106efe594f9722a27e63b4de25f6a0248",
+        "magnet": "magnet:?xt=urn:btih:56cd276106efe594f9722a27e63b4de25f6a0248&dn=%5BOne+Pace%5D%5B175-178%5D+Arabasta+09+%5B1080p%5D%5BA905C964%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce",
+        "size": 683566694,
+        "seeders": 100,
+        "leechers": 1,
+        "downloads": 41830,
+        "date": "2021-11-27T10:42:17.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 9,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            109,
+            110
+          ]
+        }
+      }
+    ],
+    "111": [
+      {
+        "title": "[One Pace] Alabasta 10 [111-112] [1080p] [4B8CC4E7]",
+        "hash": "48869d544c38227988763c9b0835e421bdaeeed1",
+        "magnet": "magnet:?xt=urn:btih:48869d544c38227988763c9b0835e421bdaeeed1&dn=%5BOne+Pace%5D%5B179-182%5D+Arabasta+10+%5B1080p%5D%5B4B8CC4E7%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969",
+        "size": 818308710,
+        "seeders": 99,
+        "leechers": 2,
+        "downloads": 52675,
+        "date": "2022-06-04T03:33:45.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 10,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            111,
+            112
+          ]
+        }
+      }
+    ],
+    "112": [
+      {
+        "title": "[One Pace] Alabasta 10 [111-112] [1080p] [4B8CC4E7]",
+        "hash": "48869d544c38227988763c9b0835e421bdaeeed1",
+        "magnet": "magnet:?xt=urn:btih:48869d544c38227988763c9b0835e421bdaeeed1&dn=%5BOne+Pace%5D%5B179-182%5D+Arabasta+10+%5B1080p%5D%5B4B8CC4E7%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969",
+        "size": 818308710,
+        "seeders": 99,
+        "leechers": 2,
+        "downloads": 52675,
+        "date": "2022-06-04T03:33:45.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 10,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            111,
+            112
+          ]
+        }
+      }
+    ],
+    "113": [
+      {
+        "title": "[One Pace] Alabasta 13 [113-118] [1080p] [58649840]",
+        "hash": "b5a0d39d7b1eda73ccb3d70ddfa608e7834b84ce",
+        "magnet": "magnet:?xt=urn:btih:b5a0d39d7b1eda73ccb3d70ddfa608e7834b84ce&dn=%5BOne+Pace%5D%5B189-192%5D+Arabasta+13+%5B1080p%5D%5B58649840%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969",
+        "size": 513697382,
+        "seeders": 106,
+        "leechers": 1,
+        "downloads": 48741,
+        "date": "2022-11-30T23:12:10.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 13,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            113,
+            116,
+            117,
+            118
+          ]
+        }
+      },
+      {
+        "title": "[One Pace] Alabasta 11 [113-114] [1080p] [C51CB284]",
+        "hash": "5b9eb12d70a9290c0684cf72282dba53c8f56e35",
+        "magnet": "magnet:?xt=urn:btih:5b9eb12d70a9290c0684cf72282dba53c8f56e35&dn=%5BOne+Pace%5D%5B183-186%5D+Arabasta+11+%5B1080p%5D%5BC51CB284%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+        "size": 828794470,
+        "seeders": 95,
+        "leechers": 1,
+        "downloads": 36434,
+        "date": "2022-08-25T06:56:34.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 11,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            113,
+            114
+          ]
+        }
+      }
+    ],
+    "114": [
+      {
+        "title": "[One Pace] Alabasta 11 [113-114] [1080p] [C51CB284]",
+        "hash": "5b9eb12d70a9290c0684cf72282dba53c8f56e35",
+        "magnet": "magnet:?xt=urn:btih:5b9eb12d70a9290c0684cf72282dba53c8f56e35&dn=%5BOne+Pace%5D%5B183-186%5D+Arabasta+11+%5B1080p%5D%5BC51CB284%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+        "size": 828794470,
+        "seeders": 95,
+        "leechers": 1,
+        "downloads": 36434,
+        "date": "2022-08-25T06:56:34.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 11,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            113,
+            114
+          ]
+        }
+      }
+    ],
+    "115": [
+      {
+        "title": "[One Pace] Alabasta 12 [115-116] [1080p] [FF26917C]",
+        "hash": "1ef273f42db2c163f28c1a740498281a571e3604",
+        "magnet": "magnet:?xt=urn:btih:1ef273f42db2c163f28c1a740498281a571e3604&dn=%5BOne+Pace%5D%5B187-189%5D+Arabasta+12+%5B1080p%5D%5BFF26917C%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969",
+        "size": 663853466,
+        "seeders": 105,
+        "leechers": 1,
+        "downloads": 50317,
+        "date": "2022-10-07T01:32:54.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 12,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            115,
+            116
+          ]
+        }
+      }
+    ],
+    "116": [
+      {
+        "title": "[One Pace] Alabasta 13 [113-118] [1080p] [58649840]",
+        "hash": "b5a0d39d7b1eda73ccb3d70ddfa608e7834b84ce",
+        "magnet": "magnet:?xt=urn:btih:b5a0d39d7b1eda73ccb3d70ddfa608e7834b84ce&dn=%5BOne+Pace%5D%5B189-192%5D+Arabasta+13+%5B1080p%5D%5B58649840%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969",
+        "size": 513697382,
+        "seeders": 106,
+        "leechers": 1,
+        "downloads": 48741,
+        "date": "2022-11-30T23:12:10.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 13,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            113,
+            116,
+            117,
+            118
+          ]
+        }
+      },
+      {
+        "title": "[One Pace] Alabasta 12 [115-116] [1080p] [FF26917C]",
+        "hash": "1ef273f42db2c163f28c1a740498281a571e3604",
+        "magnet": "magnet:?xt=urn:btih:1ef273f42db2c163f28c1a740498281a571e3604&dn=%5BOne+Pace%5D%5B187-189%5D+Arabasta+12+%5B1080p%5D%5BFF26917C%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969",
+        "size": 663853466,
+        "seeders": 105,
+        "leechers": 1,
+        "downloads": 50317,
+        "date": "2022-10-07T01:32:54.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 12,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            115,
+            116
+          ]
+        }
+      }
+    ],
+    "117": [
+      {
+        "title": "[One Pace] Alabasta 13 [113-118] [1080p] [58649840]",
+        "hash": "b5a0d39d7b1eda73ccb3d70ddfa608e7834b84ce",
+        "magnet": "magnet:?xt=urn:btih:b5a0d39d7b1eda73ccb3d70ddfa608e7834b84ce&dn=%5BOne+Pace%5D%5B189-192%5D+Arabasta+13+%5B1080p%5D%5B58649840%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969",
+        "size": 513697382,
+        "seeders": 106,
+        "leechers": 1,
+        "downloads": 48741,
+        "date": "2022-11-30T23:12:10.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 13,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            113,
+            116,
+            117,
+            118
+          ]
+        }
+      }
+    ],
+    "118": [
+      {
+        "title": "[One Pace] Alabasta 13 [113-118] [1080p] [58649840]",
+        "hash": "b5a0d39d7b1eda73ccb3d70ddfa608e7834b84ce",
+        "magnet": "magnet:?xt=urn:btih:b5a0d39d7b1eda73ccb3d70ddfa608e7834b84ce&dn=%5BOne+Pace%5D%5B189-192%5D+Arabasta+13+%5B1080p%5D%5B58649840%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fexplodie.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969",
+        "size": 513697382,
+        "seeders": 106,
+        "leechers": 1,
+        "downloads": 48741,
+        "date": "2022-11-30T23:12:10.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 13,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            113,
+            116,
+            117,
+            118
+          ]
+        }
+      },
+      {
+        "title": "[One Pace] Alabasta 14 [118-119] [1080p] [0F3017E1]",
+        "hash": "d8950e8a9686737e1a9966fbe44fa30eeaec0668",
+        "magnet": "magnet:?xt=urn:btih:d8950e8a9686737e1a9966fbe44fa30eeaec0668&dn=%5BOne+Pace%5D%5B192-195%5D+Arabasta+14+%5B1080p%5D%5B0F3017E1%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+        "size": 752458138,
+        "seeders": 102,
+        "leechers": 0,
+        "downloads": 48041,
+        "date": "2023-02-04T02:18:53.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 14,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            118,
+            119
+          ]
+        }
+      }
+    ],
+    "119": [
+      {
+        "title": "[One Pace] Alabasta 14 [118-119] [1080p] [0F3017E1]",
+        "hash": "d8950e8a9686737e1a9966fbe44fa30eeaec0668",
+        "magnet": "magnet:?xt=urn:btih:d8950e8a9686737e1a9966fbe44fa30eeaec0668&dn=%5BOne+Pace%5D%5B192-195%5D+Arabasta+14+%5B1080p%5D%5B0F3017E1%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+        "size": 752458138,
+        "seeders": 102,
+        "leechers": 0,
+        "downloads": 48041,
+        "date": "2023-02-04T02:18:53.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 14,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            118,
+            119
+          ]
+        }
+      }
+    ],
+    "120": [
+      {
+        "title": "[One Pace] Alabasta 15 [120-121] [1080p] [2AD355ED]",
+        "hash": "3a5927bc4599b185209cc79936265d57d95196c2",
+        "magnet": "magnet:?xt=urn:btih:3a5927bc4599b185209cc79936265d57d95196c2&dn=%5BOne+Pace%5D%5B196-198%5D+Arabasta+15+%5B1080p%5D%5B2AD355ED%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 631347610,
+        "seeders": 86,
+        "leechers": 2,
+        "downloads": 7679,
+        "date": "2024-08-10T02:10:54.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 15,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            120,
+            121
+          ]
+        }
+      }
+    ],
+    "121": [
+      {
+        "title": "[One Pace] Alabasta 16 [121-122] [1080p] [5E646504]",
+        "hash": "3cf270e6d4bc31029e40eb275f49a2121092c62b",
+        "magnet": "magnet:?xt=urn:btih:3cf270e6d4bc31029e40eb275f49a2121092c62b&dn=%5BOne+Pace%5D%5B199-201%5D+Arabasta+16+%5B1080p%5D%5B5E646504%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 612158669,
+        "seeders": 96,
+        "leechers": 1,
+        "downloads": 10641,
+        "date": "2024-05-17T22:59:35.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 16,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            121,
+            122
+          ]
+        }
+      },
+      {
+        "title": "[One Pace] Alabasta 15 [120-121] [1080p] [2AD355ED]",
+        "hash": "3a5927bc4599b185209cc79936265d57d95196c2",
+        "magnet": "magnet:?xt=urn:btih:3a5927bc4599b185209cc79936265d57d95196c2&dn=%5BOne+Pace%5D%5B196-198%5D+Arabasta+15+%5B1080p%5D%5B2AD355ED%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 631347610,
+        "seeders": 86,
+        "leechers": 2,
+        "downloads": 7679,
+        "date": "2024-08-10T02:10:54.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 15,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            120,
+            121
+          ]
+        }
+      }
+    ],
+    "122": [
+      {
+        "title": "[One Pace] Alabasta 16 [121-122] [1080p] [5E646504]",
+        "hash": "3cf270e6d4bc31029e40eb275f49a2121092c62b",
+        "magnet": "magnet:?xt=urn:btih:3cf270e6d4bc31029e40eb275f49a2121092c62b&dn=%5BOne+Pace%5D%5B199-201%5D+Arabasta+16+%5B1080p%5D%5B5E646504%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 612158669,
+        "seeders": 96,
+        "leechers": 1,
+        "downloads": 10641,
+        "date": "2024-05-17T22:59:35.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 16,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            121,
+            122
+          ]
+        }
+      }
+    ],
+    "123": [
+      {
+        "title": "[One Pace] Alabasta 17 [123-124] [1080p] [B5A40AD2]",
+        "hash": "f16a5459f018ba802342c64e424ff005cdb47115",
+        "magnet": "magnet:?xt=urn:btih:f16a5459f018ba802342c64e424ff005cdb47115&dn=%5BOne+Pace%5D%5B202-205%5D+Arabasta+17+%5B1080p%5D%5BB5A40AD2%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 780769690,
+        "seeders": 92,
+        "leechers": 2,
+        "downloads": 9566,
+        "date": "2024-06-15T03:40:00.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 17,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            123,
+            124
+          ]
+        }
+      }
+    ],
+    "124": [
+      {
+        "title": "[One Pace] Alabasta 17 [123-124] [1080p] [B5A40AD2]",
+        "hash": "f16a5459f018ba802342c64e424ff005cdb47115",
+        "magnet": "magnet:?xt=urn:btih:f16a5459f018ba802342c64e424ff005cdb47115&dn=%5BOne+Pace%5D%5B202-205%5D+Arabasta+17+%5B1080p%5D%5BB5A40AD2%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 780769690,
+        "seeders": 92,
+        "leechers": 2,
+        "downloads": 9566,
+        "date": "2024-06-15T03:40:00.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 17,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            123,
+            124
+          ]
+        }
+      }
+    ],
+    "125": [
+      {
+        "title": "[One Pace] Alabasta 18 [125-126] [1080p] [E4F68497]",
+        "hash": "b5f43863a0a59e5cdbc3d6a36afad34f4ab4923f",
+        "magnet": "magnet:?xt=urn:btih:b5f43863a0a59e5cdbc3d6a36afad34f4ab4923f&dn=%5BOne+Pace%5D%5B206-210%5D+Arabasta+18+%5B1080p%5D%5BE4F68497%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 836658790,
+        "seeders": 93,
+        "leechers": 1,
+        "downloads": 9596,
+        "date": "2024-07-06T03:12:44.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 18,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            125,
+            126
+          ]
+        }
+      }
+    ],
+    "126": [
+      {
+        "title": "[One Pace] Alabasta 18 [125-126] [1080p] [E4F68497]",
+        "hash": "b5f43863a0a59e5cdbc3d6a36afad34f4ab4923f",
+        "magnet": "magnet:?xt=urn:btih:b5f43863a0a59e5cdbc3d6a36afad34f4ab4923f&dn=%5BOne+Pace%5D%5B206-210%5D+Arabasta+18+%5B1080p%5D%5BE4F68497%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 836658790,
+        "seeders": 93,
+        "leechers": 1,
+        "downloads": 9596,
+        "date": "2024-07-06T03:12:44.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 18,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            125,
+            126
+          ]
+        }
+      }
+    ],
+    "127": [
+      {
+        "title": "[One Pace] Alabasta 19 [127-128] [1080p] [845C0D1D]",
+        "hash": "cf9b6a373f58b82bff412b2db09b72a1a3418543",
+        "magnet": "magnet:?xt=urn:btih:cf9b6a373f58b82bff412b2db09b72a1a3418543&dn=%5BOne+Pace%5D%5B211-213%5D+Arabasta+19+%5B1080p%5D%5B845C0D1D%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 814324122,
+        "seeders": 89,
+        "leechers": 2,
+        "downloads": 9277,
+        "date": "2024-08-03T01:39:59.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 19,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            127,
+            128
+          ]
+        }
+      }
+    ],
+    "128": [
+      {
+        "title": "[One Pace] Alabasta 20 [128-129] [1080p] [0C5E9A92]",
+        "hash": "8bba964bcef29bebf7846d56b58fa92e903c6e51",
+        "magnet": "magnet:?xt=urn:btih:8bba964bcef29bebf7846d56b58fa92e903c6e51&dn=%5BOne+Pace%5D%5B214-216%5D+Arabasta+20+%5B1080p%5D%5B0C5E9A92%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 663748608,
+        "seeders": 98,
+        "leechers": 1,
+        "downloads": 9095,
+        "date": "2024-08-10T02:10:54.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 20,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            128,
+            129
+          ]
+        }
+      },
+      {
+        "title": "[One Pace] Alabasta 19 [127-128] [1080p] [845C0D1D]",
+        "hash": "cf9b6a373f58b82bff412b2db09b72a1a3418543",
+        "magnet": "magnet:?xt=urn:btih:cf9b6a373f58b82bff412b2db09b72a1a3418543&dn=%5BOne+Pace%5D%5B211-213%5D+Arabasta+19+%5B1080p%5D%5B845C0D1D%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 814324122,
+        "seeders": 89,
+        "leechers": 2,
+        "downloads": 9277,
+        "date": "2024-08-03T01:39:59.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 19,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            127,
+            128
+          ]
+        }
+      }
+    ],
+    "129": [
+      {
+        "title": "[One Pace] Alabasta 20 [128-129] [1080p] [0C5E9A92]",
+        "hash": "8bba964bcef29bebf7846d56b58fa92e903c6e51",
+        "magnet": "magnet:?xt=urn:btih:8bba964bcef29bebf7846d56b58fa92e903c6e51&dn=%5BOne+Pace%5D%5B214-216%5D+Arabasta+20+%5B1080p%5D%5B0C5E9A92%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 663748608,
+        "seeders": 98,
+        "leechers": 1,
+        "downloads": 9095,
+        "date": "2024-08-10T02:10:54.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 20,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            128,
+            129
+          ]
+        }
+      }
+    ],
+    "130": [
+      {
+        "title": "[One Pace] Alabasta 21 [130-130] [1080p] [EAA06203]",
+        "hash": "5154d5a2f0abd8371ffb3ab7d0efe4f6f96d728a",
+        "magnet": "magnet:?xt=urn:btih:5154d5a2f0abd8371ffb3ab7d0efe4f6f96d728a&dn=%5BOne+Pace%5D%5B217-218%5D+Arabasta+21+%5B1080p%5D%5BEAA06203%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 364380160,
+        "seeders": 92,
+        "leechers": 2,
+        "downloads": 9131,
+        "date": "2024-08-16T19:35:21.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 21,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            130
           ]
         }
       }
@@ -10085,6 +11105,31 @@
             454,
             455,
             456
+          ]
+        }
+      }
+    ],
+    "457": [
+      {
+        "title": "[One Pace] Alabasta 4 [98-457] [1080p] [FF1E1708]",
+        "hash": "48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de",
+        "magnet": "magnet:?xt=urn:btih:48f7e9efea3a6c5a03a7f7cb9a609beb67aab9de&dn=%5BOne+Pace%5D%5B159-164%5D+Arabasta+04+%5B1080p%5D%5BFF1E1708%5D.mkv&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.endpot.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker01-msk-virt.corbina.net%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce",
+        "size": 538653491,
+        "seeders": 95,
+        "leechers": 1,
+        "downloads": 16501,
+        "date": "2023-11-25T00:29:59.000Z",
+        "onepace": {
+          "arc": "Alabasta",
+          "episode": 4,
+          "resolution": 1080,
+          "extended": false,
+          "covered": [
+            98,
+            100,
+            101,
+            103,
+            457
           ]
         }
       }

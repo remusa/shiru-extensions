@@ -23,18 +23,20 @@ const SHEET_ID = '1HQRMJgu_zArp-sLnvFMDzOyjdsht87eFLECxMK858lA'
 const RSS_URL = 'https://onepace.net/en/releases/rss.xml'
 const NYAA_SEARCH = 'https://nyaa.si/?f=0&c=1_2&q=%22One+Pace%22&p='
 
-// Tab names in the One Pace episode spreadsheet. Keep in sync with
-// onepace-stremio/scripts/arcs.json (same source, same 36 arcs).
+// Tab names in the One Pace episode spreadsheet, taken from the live tab bar.
+// onepace-stremio/scripts/arcs.json is close but spells "Arabasta" and lists a
+// "Specials" tab that does not exist; an unknown tab returns the Arc Overview
+// sheet instead of an error, so fetchArc validates the header.
 const ARCS = [
   'Romance Dawn', 'Orange Town', 'Syrup Village', 'Gaimon', 'Baratie',
   'Arlong Park', "The Adventures of Buggy's Crew", 'Loguetown',
   'Reverse Mountain', 'Whisky Peak', 'The Trials of Koby-Meppo',
-  'Little Garden', 'Drum Island', 'Arabasta', 'Jaya', 'Skypiea',
+  'Little Garden', 'Drum Island', 'Alabasta', 'Jaya', 'Skypiea',
   'Long Ring Long Land', 'Water Seven', 'Enies Lobby', 'Post-Enies Lobby',
   'Thriller Bark', 'Sabaody Archipelago', 'Amazon Lily', 'Impel Down',
   'The Adventures of the Straw Hats', 'Marineford', 'Post-War',
   'Return to Sabaody', 'Fishman Island', 'Punk Hazard', 'Dressrosa', 'Zou',
-  'Whole Cake Island', 'Reverie', 'Wano', 'Egghead', 'Specials'
+  'Whole Cake Island', 'Reverie', 'Wano', 'Egghead'
 ].sort((a, b) => b.length - a.length) // longest first for title parsing
 
 const noNyaa = process.argv.includes('--no-nyaa')
@@ -111,7 +113,11 @@ async function fetchArc (arc) {
   const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(arc)}`
   const cacheName = `sheet-${arc.replaceAll(/[^a-z0-9]+/gi, '_')}.csv`
   const text = await cached(cacheName, () => getText(url))
-  const rows = parseCsv(text).slice(1) // header
+  const csv = parseCsv(text)
+  if (!csv[0]?.some(cell => cell.trim() === 'One Pace Episode')) {
+    throw new Error(`unexpected sheet layout for tab ${arc} (unknown tab returns Arc Overview)`)
+  }
+  const rows = csv.slice(1) // header
   return rows.map(row => {
     const name = (row[1] ?? '').trim()
     const covered = parseCoveredAnimeEpisodes(row[3] ?? '')
