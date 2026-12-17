@@ -1,0 +1,39 @@
+name: update-onepace
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-onepace
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rebuild One Pace catalog
+        run: node onepace/scripts/build-catalog.mjs
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- onepace/catalog.json; then
+            echo "no changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add onepace/catalog.json
+          git commit -m "chore(onepace): rebuild catalog"
+          git pull --rebase origin master
+          git push
