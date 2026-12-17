@@ -63,14 +63,18 @@ export default new class OnePace extends AbstractSource {
     rows = rows.filter(row => includeExtended || !row.onepace.extended)
     rows = rows.filter(row => this.#hasLanguage(row, 'subs', this.settings.subtitleLanguage))
     rows = rows.filter(row => this.#hasLanguage(row, 'audio', this.settings.audioLanguage))
-    if (!this.settings.showUnseeded) rows = rows.filter(row => row.seeders > 0)
 
+    // Resolution is a preference, not a hard filter: a 720-only request must
+    // still see a 1080-only release instead of "found no results". Unseeded
+    // results are returned too; Shiru hides them behind its own toggle.
     const wanted = parseInt(resolution, 10) || null
     if (wanted) {
       const exact = rows.filter(row => row.onepace.resolution === wanted)
       if (exact.length) rows = exact
-      else if (this.settings.fallbackLowerResolution) rows = rows.filter(row => !row.onepace.resolution || row.onepace.resolution <= wanted)
-      else rows = []
+      else {
+        const lower = rows.filter(row => !row.onepace.resolution || row.onepace.resolution <= wanted)
+        if (lower.length) rows = lower
+      }
     }
 
     return this.#best(rows, episode).map(row => ({
