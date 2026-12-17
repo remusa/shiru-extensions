@@ -39,6 +39,8 @@ Data is rebuilt by `onepace/scripts/build-catalog.mjs` from:
 
 The extension reads the generated `onepace/catalog.json` from GitHub raw. `onepace.net` and `nyaa.si` send no CORS headers, and Shiru only bypasses CORS on Android; GitHub raw is CORS-enabled everywhere.
 
+`.github/workflows/update-onepace.yml` rebuilds the catalog daily and commits it only when it changed.
+
 Rebuild:
 
 ```
