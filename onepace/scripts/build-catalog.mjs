@@ -146,6 +146,16 @@ function indexArc (rows) {
 }
 
 // --- rss -------------------------------------------------------------------
+// The RSS description carries the tracks inside each release, e.g.
+// <dt>Subtitle tracks</dt><dd>en, es-LatAm</dd><dt>Audio tracks</dt><dd>ja</dd>
+function parseTracks (description) {
+  const field = name => {
+    const match = new RegExp(`<dt>${name}</dt>\\s*<dd>(.*?)</dd>`, 's').exec(description)
+    return match ? match[1].split(',').map(value => value.trim()).filter(Boolean) : []
+  }
+  return { subs: field('Subtitle tracks'), audio: field('Audio tracks'), dubtitles: field('Dubtitles') }
+}
+
 function parseRss (xml) {
   const items = []
   for (const match of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
@@ -156,12 +166,14 @@ function parseRss (xml) {
     const magnet = xmlTag(item, 'torrent:magnetURI')
     const pubDate = xmlTag(item, 'pubDate')
     const category = xmlTag(item, 'category')
+    const languages = parseTracks(xmlTag(item, 'description'))
     const resolutionMatch = title.match(/\[(\d+)p\]/)
     items.push({
       title,
       hash,
       magnet,
       category,
+      languages,
       date: pubDate ? new Date(pubDate).toISOString() : null,
       resolution: resolutionMatch ? Number(resolutionMatch[1]) : null,
       crc: title.match(/\[([0-9A-F]{8})\]/)?.[1] ?? null
@@ -284,6 +296,7 @@ async function main () {
       leechers: peer?.leechers ?? 0,
       downloads: peer?.downloads ?? 0,
       date: item.date,
+      languages: item.languages,
       onepace: { arc: row.arc, episode: row.number, resolution: item.resolution, extended, covered: episodes }
     }
     for (const episode of episodes) {

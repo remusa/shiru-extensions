@@ -43,12 +43,25 @@ export default new class OnePace extends AbstractSource {
       b.seeders - a.seeders)
   }
 
+  #hasLanguage (row, kind, wanted) {
+    if (!wanted) return true
+    const normalise = value => value.toLowerCase().replaceAll('_', '-')
+    const target = normalise(wanted)
+    const latinSpanish = new Set(['es-latam', 'es-419', 'es-la'])
+    return (row.languages?.[kind] ?? []).some(track => {
+      const value = normalise(track)
+      return latinSpanish.has(target) ? latinSpanish.has(value) : value === target
+    })
+  }
+
   /** @type {import('../index.d.ts').SearchFunction} */
   async single ({ anilistId, episode, resolution }) {
     if (anilistId !== ONE_PIECE_ANILIST_ID || episode == null) return []
 
     let rows = (await this.#load()).episodes?.[String(episode)] ?? []
     rows = rows.filter(row => this.settings.includeExtended || !row.onepace.extended)
+    rows = rows.filter(row => this.#hasLanguage(row, 'subs', this.settings.subtitleLanguage))
+    rows = rows.filter(row => this.#hasLanguage(row, 'audio', this.settings.audioLanguage))
     if (!this.settings.showUnseeded) rows = rows.filter(row => row.seeders > 0)
 
     const wanted = parseInt(resolution, 10) || null
