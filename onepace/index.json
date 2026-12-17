@@ -2,7 +2,7 @@
   {
     "id": "onepace",
     "name": "One Pace",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "main": "sources/onepace",
     "update": "gh:remusa/shiru-extensions/onepace",
     "type": "torrent",
@@ -42,12 +42,12 @@
         "key": "subtitleLanguage",
         "label": "Subtitle language",
         "type": "dropdown",
-        "default": "",
+        "default": "any",
         "description": "Only show releases that include this subtitle track. The player still chooses the track.",
         "options": [
           {
             "label": "Any",
-            "value": ""
+            "value": "any"
           },
           {
             "label": "English",
@@ -111,12 +111,12 @@
         "key": "audioLanguage",
         "label": "Audio language",
         "type": "dropdown",
-        "default": "",
+        "default": "any",
         "description": "Only show releases that include this audio track.",
         "options": [
           {
             "label": "Any",
-            "value": ""
+            "value": "any"
           },
           {
             "label": "Japanese",

@@ -44,7 +44,7 @@ export default new class OnePace extends AbstractSource {
   }
 
   #hasLanguage (row, kind, wanted) {
-    if (!wanted) return true
+    if (!wanted || wanted === 'any') return true
     const normalise = value => value.toLowerCase().replaceAll('_', '-')
     const target = normalise(wanted)
     const latinSpanish = new Set(['es-latam', 'es-419', 'es-la'])
