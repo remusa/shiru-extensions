@@ -59,7 +59,8 @@ export default new class OnePace extends AbstractSource {
     if (anilistId !== ONE_PIECE_ANILIST_ID || episode == null) return []
 
     let rows = (await this.#load()).episodes?.[String(episode)] ?? []
-    rows = rows.filter(row => this.settings.includeExtended || !row.onepace.extended)
+    const includeExtended = this.settings.includeExtended ?? true
+    rows = rows.filter(row => includeExtended || !row.onepace.extended)
     rows = rows.filter(row => this.#hasLanguage(row, 'subs', this.settings.subtitleLanguage))
     rows = rows.filter(row => this.#hasLanguage(row, 'audio', this.settings.audioLanguage))
     if (!this.settings.showUnseeded) rows = rows.filter(row => row.seeders > 0)

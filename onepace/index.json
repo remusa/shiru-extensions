@@ -2,7 +2,7 @@
   {
     "id": "onepace",
     "name": "One Pace",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "main": "sources/onepace",
     "update": "gh:remusa/shiru-extensions/onepace",
     "type": "torrent",
@@ -14,7 +14,7 @@
         "key": "includeExtended",
         "label": "Extended cuts",
         "type": "toggle",
-        "default": false,
+        "default": true,
         "description": "Include One Pace Extended releases, which keep extra fight scenes."
       },
       {
