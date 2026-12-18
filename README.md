@@ -1,4 +1,4 @@
-# remusa Shiru extensions
+# Shiru extensions
 
 Personal [Shiru](https://github.com/RockinChaos/Shiru) extension repository.
 
